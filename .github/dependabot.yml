@@ -5,20 +5,12 @@ updates:
   schedule:
     interval: weekly
     day: saturday
-    time: 02:00
-    timezone: Australia/Brisbane
-  groups:
-    cargo:
-      patterns:
-      - '*'
+    time: "02:00"
+    timezone: "Australia/Brisbane"
 - package-ecosystem: github-actions
   directory: /
   schedule:
     interval: weekly
     day: saturday
-    time: 02:00
-    timezone: Australia/Brisbane
-  groups:
-    github-actions:
-      patterns:
-      - '*'
+    time: "02:00"
+    timezone: "Australia/Brisbane"
